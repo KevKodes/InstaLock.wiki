@@ -28,7 +28,7 @@
 ## 8. Bonus - HashTags
    * Users can add a hashtag to images uploaded
 ## 9. Bonus - Vault
-* Users can add a hashtag to images uploaded
+
 
 
 
