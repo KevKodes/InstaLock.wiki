@@ -9,11 +9,11 @@
    * Logged in users can post images 
    * Logged in users can delete images
    * Logged in users can update images
-## 4. Follows and Feeds
+## 4. Comments
+
+## 5. Follows and Feeds
    *  Logged in users will be able to follow other users
    *  Logged in users will be able to view images posted by other users
-## 5. Dashboard and Profile
-   * Users have a public profile of their publicized content
 ## 6. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
@@ -27,3 +27,8 @@
    * Users can send messages directly to another user
 ## 8. Bonus - HashTags
    * Users can add a hashtag to images uploaded
+## 9. Bonus - Vault
+* Users can add a hashtag to images uploaded
+
+
+
