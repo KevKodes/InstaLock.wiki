@@ -10,7 +10,7 @@
    * Logged in users can delete images
    * Logged in users can update images
 ## 4. Comments
-
+   * Logged in users can comment on other users images
 ## 5. Follows and Feeds
    *  Logged in users will be able to follow other users
    *  Logged in users will be able to view images posted by other users
