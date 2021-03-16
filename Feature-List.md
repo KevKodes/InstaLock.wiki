@@ -24,11 +24,11 @@
    * Discussion of both challenges faced and the way the team solved them
    * Code snippets to highlight the best code
 ## 7. Bonus - Direct Messaging
-   * Users can send messages directly to another user
+   * Logged in users can send messages directly to another user
 ## 8. Bonus - HashTags
-   * Users can add a hashtag to images uploaded
+   * Logged in users can add a hashtag to images uploaded
 ## 9. Bonus - Vault
-
+   * Logged in users can have the option to make certain photos private on their profile
 
 
 
