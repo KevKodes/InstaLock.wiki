@@ -1,6 +1,6 @@
 Welcome to the photo-haven wiki!
 
-## [Feature List](https://github.com/KevKodes/photo-haven/wiki/features)
+## [Feature List](https://github.com/KevKodes/photo-haven/wiki/Feature-List)
 List of features needed for the minimum viable product
 
 ## [Database Schema](https://github.com/KevKodes/photo-haven/wiki/Database-Schema)
