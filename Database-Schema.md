@@ -23,31 +23,34 @@
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
-
+### Model Associations:
 ***
 
 ## Followers
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
-
+### Model Associations:
 ***
 
 ## Feeds
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
-
+### Model Associations:
 ***
 
 ## Likes
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
-
+### Model Associations:
 ***
 
 ## Comments
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
+### Model Associations:
+***
+
