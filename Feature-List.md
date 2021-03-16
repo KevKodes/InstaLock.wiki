@@ -3,7 +3,7 @@
    * Hosted on a live link that never sleeps
 ## 2. New Account Creation, Login, and Guest/Demo Login
    * Users can sign up, sign in, log out
-   * Users can use a demo login to try the side
+   * Users can use a demo login to try the site
    * Users can't use certain features without logging in (posting, commenting, liking)
 ## 3. Images
    * Logged in users can post images 
