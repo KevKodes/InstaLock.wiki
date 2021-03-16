@@ -3,6 +3,9 @@ Welcome to the photo-haven wiki!
 ## [Feature List](https://github.com/KevKodes/photo-haven/wiki/Feature-List)
 List of features needed for the minimum viable product
 
+## [User Stories](https://github.com/KevKodes/photo-haven/wiki/User-Stories)
+Layout of the site from the user's perspective
+
 ## [Database Schema](https://github.com/KevKodes/photo-haven/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
