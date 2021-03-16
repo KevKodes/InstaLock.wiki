@@ -5,15 +5,15 @@
    * Users can sign up, sign in, log out
    * Users can use a demo login to try the site
    * Users can't use certain features without logging in (posting, commenting, liking)
-## 3. Images
-   * Logged in users can post images 
-   * Logged in users can delete images
-   * Logged in users can update images
+## 3. Photos
+   * Logged in users can post photos 
+   * Logged in users can delete photos
+   * Logged in users can update photos
 ## 4. Comments
-   * Logged in users can comment on other users images
+   * Logged in users can comment on other users photos
 ## 5. Follows and Feeds
    *  Logged in users will be able to follow other users
-   *  Logged in users will be able to view images posted by other users
+   *  Logged in users will be able to view photos posted by other users
 ## 6. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
