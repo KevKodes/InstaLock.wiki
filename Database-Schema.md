@@ -17,5 +17,37 @@
 ### Model Associations:
 * Unique index on `[username, email]`
 
+***
+
+## Photos
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
 
 ***
+
+## Followers
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+
+***
+
+## Feeds
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+
+***
+
+## Likes
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+
+***
+
+## Comments
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
