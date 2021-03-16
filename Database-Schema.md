@@ -9,7 +9,7 @@
 | firstName | varchar | Not Null, 30 chars or less |
 | lastName | varchar | Not Null, 30 chars or less |
 | email | varchar | Not Null, Unique, 50 chars or less |
-| hashedPpassword | string.binary | Not Null |
+| hashedPassword | string.binary | Not Null |
 | photoFile | text | Nullable |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
