@@ -6,9 +6,8 @@
    * Users can use a demo login to try the site
    * Users can't use certain features without logging in (posting, commenting, liking)
 ## 3. Posts
-   * Logged in users can post photos 
-   * Logged in users can delete photos
-   * Logged in users can update photos
+   * Logged in users can post photos with captions
+   * Logged in users can delete or vault posts
 ## 4. Comments
    * Logged in users can comment on other users photos
 ## 5. Follows and Feeds
