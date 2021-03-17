@@ -139,4 +139,67 @@ As an authorized user, I want to access my own posts so I can delete or vault my
   * Then I will see a vault and delete button
 * When I click on someone else post from their profile feed
   * Then I will not see a vault or delete button
+Followers
+As an authorized user, I want to be able to follow a user I have found through the discovery page, search bar, or from another follower's page.
+
+Questions:
+How would a user know that they have started following another user?
+	Their personal page would showcase the newly followed user's posts.
+				&
+	The followed user will be listed on the user's follower list. 
+
+Acceptance Criteria:
+When I click on the followers or following buttons on my profile page
+	Then a modal appears showing the list of people i am following or people following 	me respectively. 
+
+Comments
+As an authorized user, I want to be able to comment on posts that interest me regardless if I am following the user or not. 
+
+Questions:
+Are there any restrictions to whose posts users can comment on?
+	No, all authorized users can comment on any post.
+Are all comments visible on posts?
+	Yes, comments will be listed in order of creation, newer comments shown first. 
+How many comments is allowed per user?
+	For now, unlimited comments per user. 
+
+Acceptance Criteria:
+When I comment on a post
+	Then I will be able to write as much content as I like
+	And be able to see my comment appear at the top of the comment list
+
+Likes
+As an authorized user, I want to be able to like posts that interest me regardless if I am following the user or not. 
+
+Questions:
+How many times can a user like the same post?
+	Only once per user.
+Can users unlike or dislike a post?
+	User can unlike their initial like but cannout dislike a post.
+Is there a limit to how many likes a post can have?
+	No, posts can an unlimited number of likes.
+
+Acceptance Criteria:
+When I like a post
+	Then the like count will increase by one for the given post
+	And a unlike button will replace the like button
+When I unlike a post
+	Then the like count will decrease by one for the given post
+	And a like button will replace the unlike button
+
+
+Vault
+As an authorized user, I want to be able to vault my posts from the start or at a later time to hide them from the public eye.
+
+Questions:
+Who can see vaulted posts?
+	Only the user who owns the post.
+Where are the vaulted posts located?
+	They continue to live on the user's profile page. 
+
+Acceptance Criteria:
+When I vault a post 
+	Then it will be removed from public feeds
+When I click the vault button on my post
+	Then an unvault button will replace the vault button
 
