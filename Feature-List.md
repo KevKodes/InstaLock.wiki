@@ -9,7 +9,7 @@
    * Logged in users can post photos with captions
    * Logged in users can delete or vault posts
 ## 4. Comments
-   * Logged in users can comment on other users photos
+   * Logged in users can comment on other users posts
 ## 5. Follows and Feeds
    *  Logged in users will be able to follow other users
    *  Logged in users will be able to view photos posted by other users
