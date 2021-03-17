@@ -208,7 +208,7 @@ As an authorized user, I want to be able to vault my posts from the start or at 
 
 ## Photos
 
-As an authorized user, I want to be able to upload photos so that I can express/present myself in any way I want
+As an authorized user, I want to be able to upload photos with a caption (post) so that I can express/present myself in any way I want
 
 ### Questions
 * How will I be able to upload a photo?
@@ -216,12 +216,18 @@ As an authorized user, I want to be able to upload photos so that I can express/
   * then a modal will appear to allow the user to select a photo from their local files
 * Will I be able to add a caption to my photo?
   * Yes, before completely uploading a photo, there will be a section to add a caption and
-  * then there will be a button to share (complete the upload)
+  * then there will be a button to share (complete the post)
 * Will I be able to update or change my photos after upload?
   * No, once a photo is uploaded, the only options are deleting or vaulting
-* When completing an upload, where will I be redirected to?
+* When finalizing a post, where will I be redirected to?
   * After completing an upload, you will be redirected to your `/personalfeed`
 
+### Acceptance Criteria 
+* When I want to upload a photo
+  * then a modal will appear for me to select an image file
+  * then I can finalize the post with a caption
+* When I finish uploading a post
+  * then I will be redirected to my personal feed to see my post at the top
 
 
 
