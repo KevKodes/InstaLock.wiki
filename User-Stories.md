@@ -139,6 +139,7 @@ As an authorized user, I want to access my own posts so I can delete or vault my
   * Then I will see a vault and delete button
 * When I click on someone else post from their profile feed
   * Then I will not see a vault or delete button
+
 Followers
 As an authorized user, I want to be able to follow a user I have found through the discovery page, search bar, or from another follower's page.
 
