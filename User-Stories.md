@@ -132,7 +132,7 @@ As an authorized user, I want to access my own posts so I can delete or vault my
 * Will users be able to undo a deleted post?
   * No, all deleted posts will be permanently deleted.
 * Will users be able to un-vault a vaulted post?
-  *Yes, users will be able to vault and un-vault freely.
+  * Yes, users will be able to vault and un-vault freely.
 
 ### Acceptance Criteria:
 * When I click on one of my posts on my profile feed
