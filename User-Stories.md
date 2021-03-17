@@ -138,5 +138,5 @@ As an authorized user, I want to access my own posts so I can delete or vault my
 * When I click on one of my posts on my profile feed
   * Then I will see a vault and delete button
 * When I click on someone else post from their profile feed
-  *Then I will not see a vault or delete button
+  * Then I will not see a vault or delete button
 
