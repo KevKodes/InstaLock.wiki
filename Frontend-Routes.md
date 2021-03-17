@@ -6,3 +6,7 @@ Authentication not required to access.
 ## `/accounts/login`
 
 ## `/explore`
+
+## `/:username`
+
+## 
