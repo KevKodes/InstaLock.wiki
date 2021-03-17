@@ -8,6 +8,7 @@
 ## 3. Posts
    * Logged in users can post photos with captions
    * Logged in users can delete or vault posts
+   * Logged in users can like a post
 ## 4. Comments
    * Logged in users can comment on other users posts
 ## 5. Follows and Feeds
