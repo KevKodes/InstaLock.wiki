@@ -206,3 +206,23 @@ As an authorized user, I want to be able to vault my posts from the start or at 
 * When I click the vault button on my post
   * Then an un-vault button will replace the vault button
 
+## Photos
+
+As an authorized user, I want to be able to upload photos so that I can express/present myself in any way I want
+
+### Questions
+* How will I be able to upload a photo?
+  * In the navbar, there will be an upload button and
+  * then a modal will appear to allow the user to select a photo from their local files
+* Will I be able to add a caption to my photo?
+  * Yes, before completely uploading a photo, there will be a section to add a caption and
+  * then there will be a button to share (complete the upload)
+* Will I be able to update or change my photos after upload?
+  * No, once a photo is uploaded, the only options are deleting or vaulting
+* When completing an upload, where will I be redirected to?
+  * After completing an upload, you will be redirected to your `/personalfeed`
+
+
+
+
+
