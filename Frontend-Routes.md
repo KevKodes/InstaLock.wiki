@@ -1,12 +1,17 @@
 User-facing routes
 
-## `/` (splash page for sign up)
-Authentication not required to access.
+## `/` (Splash page)
+Shows buttons linking to signup and login pages.
 
-## `/accounts/login`
+## `/login`
 
-## `/explore`
+## `/signup`
+
+## `/personal` (User's personal feed)
+User must be authenticated to access. Shows a feed of posts from people the user follows.
+
+## `/discovery`
+Tiled view of photos from all users 
 
 ## `/:username`
 
-## 
