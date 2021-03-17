@@ -83,4 +83,55 @@ As a first-time user who just wants to demo PhotoHaven, I want to be able to try
 * When the Demo user tries to post a photo
   * Then photo, comments, and likes will be added to the database
 
+Discovery Feed
+As an authorized user, I want to be able to see posts from all users that are made public, in order to find users I am interested in following. 
+
+Questions:
+When the user logs in or signs up, will land on the discovery feed?
+	No, users will land on their personal feed but will have access to the discovery feed. 
+How will users be able to follow other users?
+	Users will be able to select a user by their username and after being redirected to 	 	their profile page, they will be able to click a follow button.
+Will users be able to comment and/or like on posts in the discovery feed?
+	Yes, commenting or liking is enabled for all authorized users regardless of which feed 	they are in. 
+What comments are visible on each post?
+	All comments are visible and ordered by date created, newest shown first. 
+
+Acceptance Criteria:
+When I comment on a user's post 
+	Then I will see my comment pop up at the top of the comment list. 
+When I like a user's post
+	Then the user's post's like section will increase by one. 
+
+Personal Feed
+As an authorized user, I want to be able to see all the posts from my followers, so I can potentially comment and/or like their post. 
+
+Questions:
+Whose posts/photos will users see on their unique feed?
+	* Users will only see posts from themselves and the people they follow. 
+What will the generic layout be for the feed?
+	* The feed will be displayed via an infinite scroll
+
+Acceptance Criteria:
+When I login, my feed's posts will be sorted by date & time posted
+	Then I can scroll through and choose posts to comment and/or like
+If I click on one of my follower's username on my feed
+	Then I will be redirected to that user's profile page
+
+
+Profile Feed
+As an authorized user, I want to access my own posts so I can delete or vault my posts. 
+
+Questions:
+Will users be able to rectify their posts?
+	No, users will not be able to update or edit their posts.
+Will users be able to undo a deleted post?
+	No, all deleted posts will be permanently deleted.
+Will users be able to unvault a vaulted post?
+	Yes, users will be able to vault and unvault freely.
+
+Acceptance Criteria:
+When I click on one of my posts on my profile feed
+	Then I will see a vault and delete button
+When I click on someone elses post from their profile feed
+	Then I will not see a vault or delete button
 
