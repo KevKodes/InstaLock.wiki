@@ -18,6 +18,9 @@
 
 ### Model Associations:
 * Unique index on `[username, email]`
+* Migration `hasMany` `Posts` association.
+* Migration `hasMany` `Comments` association.
+* Migration `hasMany` `Likes` association.
 
 ***
 
