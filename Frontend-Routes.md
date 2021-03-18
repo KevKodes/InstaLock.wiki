@@ -12,6 +12,7 @@ Route showing a form for new users sign up.
 
 ### `/personal`
 Route displaying a user's personal feed.
+Page displayed as a single column infinite scroll with captions and comments attached to photos.
 User must be authenticated to access. Shows a feed of posts from only people the user follows.
 
 ### `/discovery` 
@@ -20,4 +21,5 @@ Page is displayed as a tiled view of photos.
 
 ### `/:username`
 Route that displays a user's profile.
+Page is displayed as a tiled view of photos.
 
