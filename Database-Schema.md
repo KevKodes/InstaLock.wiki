@@ -11,8 +11,8 @@
 | email | varchar | Not Null, Unique, 50 chars or less |
 | hashedPassword | string.binary | Not Null |
 | profileImage | text | Nullable |
-| following | array | Default: [] |
-| followers | array | Default: [] |
+| following | array | Not Null, Default: [] |
+| followers | array | Not Null, Default: [] |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
@@ -36,17 +36,17 @@
 ### Model Associations:
 ***
 
-## Followers
+## Comments
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
-### Model Associations:
-***
+| id | integer | Primary Key, Not Null |
+| userId | integer | Foreign Key, Not Null |
+| postId | integer | Foreign Key, Not Null |
+| body | text | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
 
-## Feeds
-
-| Attribute Name | Attribute Type | Constraints
-|---|---|---|
 ### Model Associations:
 ***
 
@@ -54,13 +54,21 @@
 
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
+| id | integer | Primary Key, Not Null |
+| userId | integer | Foreign Key, Not Null |
+| postId | integer | Foreign Key, Not Null |
+| commentId | integer | Foreign Key, Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
 ### Model Associations:
+* `userId` references `Users` table.
+* `postId` references `Posts` table.
+* `commentId` references `Comments` table.
+* Migration `belongsTo` `Users` association.
+* Migration `belongsTo` `Posts` association. 
+* Migration `belongsTo` `Comments` association.  
 ***
 
-## Comments
 
-| Attribute Name | Attribute Type | Constraints
-|---|---|---|
-### Model Associations:
-***
 
