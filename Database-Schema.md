@@ -80,7 +80,7 @@
 * Migration `belongsTo` `Comments` association.  
 ***
 ## Visual Aid
-![Schema](https://i.postimg.cc/3rXt67hD/Data-Base-Schema-Photo-Haven.png)
+![Schema](https://i.postimg.cc/JzGc1Cfx/Data-Base-Schema-Photo-Haven.png)
 ***
 
 
