@@ -37,6 +37,8 @@
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
+* Migration `belongsTo` `Users` association.
+* Migration `hasMany` `Comments` association.
 ***
 
 ## Comments
@@ -51,6 +53,8 @@
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
+* Migration `belongsTo` `Users` association.
+* Migration `belongsTo` `Comments` association.
 ***
 
 ## Likes
