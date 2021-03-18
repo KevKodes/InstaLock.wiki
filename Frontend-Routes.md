@@ -7,7 +7,7 @@ Shows buttons linking to signup and login pages.
 ### `/login`
 Route showing a form for user login.
 
-###`/signup`
+### `/signup`
 Route showing a form for new users sign up.
 
 ### `/personal`
