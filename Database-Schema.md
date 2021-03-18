@@ -37,6 +37,7 @@
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
+* `userId` references `Users` table.
 * Migration `belongsTo` `Users` association.
 * Migration `hasMany` `Comments` association.
 ***
@@ -53,8 +54,10 @@
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
+* `userId` references `Users` table.
+* `postId` references `Posts` table.
 * Migration `belongsTo` `Users` association.
-* Migration `belongsTo` `Comments` association.
+* Migration `belongsTo` `Posts` association.
 ***
 
 ## Likes
