@@ -30,7 +30,7 @@
 |---|---|---|
 | id | integer | Primary Key, Not Null |
 | userId | integer | Foreign Key, Not Null |
-| photoURL | text | Nullable |
+| photoURL | text | Not Null |
 | caption | text | Nullable |
 | vaulted | Boolean | Not Null, Default: False |
 | createdAt | datetime | Not Null |
@@ -66,8 +66,8 @@
 |---|---|---|
 | id | integer | Primary Key, Not Null |
 | userId | integer | Foreign Key, Not Null |
-| postId | integer | Foreign Key, Not Null |
-| commentId | integer | Foreign Key, Not Null |
+| postId | integer | Foreign Key, Nullable |
+| commentId | integer | Foreign Key, Nullable |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
