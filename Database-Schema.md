@@ -79,6 +79,11 @@
 * Migration `belongsTo` `Posts` association. 
 * Migration `belongsTo` `Comments` association.  
 ***
+## Visual Aid
+![Schema](https://i.postimg.cc/3rXt67hD/Data-Base-Schema-Photo-Haven.png)
+***
+
+
 
 
 
