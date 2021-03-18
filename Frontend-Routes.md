@@ -1,23 +1,23 @@
-User-facing routes
+## User-facing routes
 
-## `/` 
+### `/` 
 Splash page
 Shows buttons linking to signup and login pages.
 
-## `/login`
+### `/login`
 Route showing a form for user login.
 
-## `/signup`
+###`/signup`
 Route showing a form for new users sign up.
 
-## `/personal`
+### `/personal`
 Route displaying a user's personal feed.
 User must be authenticated to access. Shows a feed of posts from only people the user follows.
 
-## `/discovery` 
+### `/discovery` 
 Feed with photos from all users for finding new people to follow.
 Page is displayed as a tiled view of photos.
 
-## `/:username`
+### `/:username`
 Route that displays a user's profile.
 
