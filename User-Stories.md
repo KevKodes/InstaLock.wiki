@@ -74,7 +74,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 
 ## Demo User
 
-As a first-time user who just wants to demo PhotoHaven, I want to be able to try out the site with a demo user login via a single button click on the login form, so that I can access the site without having to go through the trouble of creating a new account.
+As a first-time user who just wants to demo InstaLock, I want to be able to try out the site with a demo user login via a single button click on the login form, so that I can access the site without having to go through the trouble of creating a new account.
 
 ### Questions
 * What features will the demo-user be able to access?
