@@ -1,16 +1,16 @@
-Welcome to the photo-haven wiki!
+Welcome to the InstaLock wiki!
 
-## [Feature List](https://github.com/KevKodes/photo-haven/wiki/Feature-List)
+## [Feature List](https://github.com/KevKodes/InstaLock/wiki/Feature-List)
 List of features needed for the minimum viable product
 
-## [User Stories](https://github.com/KevKodes/photo-haven/wiki/User-Stories)
+## [User Stories](https://github.com/KevKodes/InstaLock/wiki/User-Stories)
 Layout of the site from the user's perspective
 
-## [Database Schema](https://github.com/KevKodes/photo-haven/wiki/Database-Schema)
+## [Database Schema](https://github.com/KevKodes/InstaLock/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
-## [Frontend Routes](https://github.com/KevKodes/photo-haven/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/KevKodes/InstaLock/wiki/Frontend-Routes)
 Routes that return an HTML page for user interaction
 
-## [API Documentation](https://github.com/KevKodes/photo-haven/wiki/API-Documentation)
+## [API Documentation](https://github.com/KevKodes/InstaLock/wiki/API-Documentation)
 API routes that return JSON and will be used by frontend routes for accessing that database
